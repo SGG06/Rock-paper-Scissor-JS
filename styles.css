@@ -1,0 +1,122 @@
+body{
+    background: linear-gradient(135deg,#222 0%, #444 100%);
+    margin: 0;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+}
+
+h1{
+    text-align: center;
+    color: #fff;
+    font-size: 44px;
+    margin: 8px 0 20px;
+}
+
+.container{
+    max-width: 900px;
+    margin: 0 auto;
+    background: rgba(255,255,255,0.04);
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+}
+
+.score{
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.score p{
+    margin: 4px 0;
+    font-size: 20px;
+}
+
+.choices{
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin: 12px 0 18px;
+}
+
+.choice-btn{
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 12px 18px;
+    width: 120px;
+    height: 120px;
+    border-radius: 12px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    transition: transform .12s ease, box-shadow .12s ease;
+}
+
+.choice-btn:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+}
+
+.choice-btn .icon{
+    font-size: 40px;
+}
+.choice-btn .label{
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.display{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 14px;
+}
+
+.player,.computer{
+    text-align: center;
+}
+.choice-display{
+    width: 140px;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 64px;
+    background: rgba(0,0,0,0.25);
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.vs{
+    font-weight: 700;
+    opacity: 0.9;
+}
+
+.result{
+    text-align: center;
+    margin-top: 16px;
+}
+.result p{
+    font-size: 20px;
+    margin: 8px 0 12px;
+}
+
+.reset-btn{
+    background: #ff6b6b;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.selected{
+    box-shadow: 0 12px 30px rgba(255,255,255,0.06) inset;
+    transform: translateY(-8px) scale(1.02);
+}
+
+    

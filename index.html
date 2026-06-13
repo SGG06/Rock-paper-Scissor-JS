@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Rock • Paper • Scissors</h1>
+    <div class="container">
+        <div class="score">
+            <h2>Score</h2>
+            <p id="player-score">Player: 0</p>
+            <p id="computer-score">Computer: 0</p>
+            <h3>Player who scores 5 points first wins!</h3>
+        </div>
+
+        <div class="choices">
+            <button id="rock" class="choice-btn" aria-label="rock">
+                <div class="icon">✊</div>
+                <div class="label">Rock</div>
+            </button>
+            <button id="paper" class="choice-btn" aria-label="paper">
+                <div class="icon">✋</div>
+                <div class="label">Paper</div>
+            </button>
+            <button id="scissors" class="choice-btn" aria-label="scissors">
+                <div class="icon">✌️</div>
+                <div class="label">Scissors</div>
+            </button>
+        </div>
+
+        <div class="display">
+            <div class="player">
+                <h3>You</h3>
+                <div id="player-choice" class="choice-display">—</div>
+            </div>
+            <div class="vs">VS</div>
+            <div class="computer">
+                <h3>Computer</h3>
+                <div id="computer-choice" class="choice-display">—</div>
+            </div>
+        </div>
+
+        <div class="result">
+            <h2>Result</h2>
+            <p id="result-message">Make your move!</p>
+            <button id="reset" class="reset-btn">Reset</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
